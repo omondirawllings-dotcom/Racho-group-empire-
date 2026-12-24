@@ -1,0 +1,9 @@
+{
+  "appId": "com.rachogroup.empire",
+  "appName": "Racho Group Empire",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
